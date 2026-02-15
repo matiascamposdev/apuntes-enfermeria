@@ -1,19 +1,21 @@
 @echo off
-title Respaldo Automatico - Matias Campos Dev
-echo Preparando respaldo de apuntes...
+title Respaldo TENS - Matias Campos Dev
+echo Iniciando respaldo de apuntes de Enfermeria...
 
-:: Navega a la carpeta de tus apuntes
-cd /d "%USERPROFILE%\Documents\apuntes-enfermeria"
+:: Entrar a tu carpeta de estudios
+cd /d "%USERPROFILE%\Documents\apuntes enfermeria"
 
-:: Agrega todos los archivos nuevos (PDFs, fotos de Anatomofisiología, etc.)
+:: Agregar cambios (incluyendo cambios de nombre de TNS a TENS)
 git add .
 
-:: Crea el punto de guardado con la fecha y hora actual
-git commit -m "Respaldo realizado el %date% a las %time%"
+:: Crear el punto de guardado con fecha y hora
+git commit -m "Respaldo automatico TENS: %date% %time%"
 
-:: Sube los cambios a GitHub
+:: Subir a tu GitHub (Matias-Campos-Dev)
 git push origin main
 
 echo.
-echo ¡Respaldo completado con exito en la cuenta de Matias Campos Dev!
+echo --------------------------------------------------
+echo ¡Respaldo completado con exito en la nube!
+echo --------------------------------------------------
 pause
